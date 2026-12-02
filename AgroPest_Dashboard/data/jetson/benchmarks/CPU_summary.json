@@ -1,0 +1,16 @@
+{
+    "device": "CPU",
+    "backend": "ONNX Runtime CPU",
+    "unique_images": 40,
+    "measured_inferences": 120,
+    "average_latency_ms": 86.07562591665403,
+    "minimum_latency_ms": 73.96099800007505,
+    "maximum_latency_ms": 236.81858100007958,
+    "p50_latency_ms": 79.36211149944938,
+    "p95_latency_ms": 109.52854075017058,
+    "p99_latency_ms": 223.55785913996448,
+    "std_latency_ms": 24.34428948680973,
+    "fps": 11.617690715003196,
+    "average_inference_ms": 75.86343288421631,
+    "peak_process_ram_mb": 542.890625
+}

@@ -1,0 +1,22 @@
+{
+  "model": "YOLOv10n",
+  "test_images": 40,
+  "selection_seed": 42,
+  "selection_method": "Local seeded random test subset",
+  "shared_benchmark_manifest_verified": false,
+  "execution_provider": "CPUExecutionProvider",
+  "confidence_threshold": 0.25,
+  "matching_iou_threshold": 0.99,
+  "confidence_tolerance": 0.001,
+  "max_detections": 100,
+  "passed_images": 40,
+  "failed_images": 0,
+  "pytorch_detections": 47,
+  "onnx_detections": 47,
+  "matched_detections": 47,
+  "minimum_matched_IoU": 0.9999990463256836,
+  "max_confidence_difference": 7.152557373046875e-06,
+  "max_box_difference_pixels": 0.0001373291015625,
+  "prediction_parity_verified": true,
+  "jetson_runtime_verified": false
+}

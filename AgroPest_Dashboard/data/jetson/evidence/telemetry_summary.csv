@@ -1,0 +1,5 @@
+metric,minimum,average,maximum,samples
+gpu_utilization_percent,0.0,49.4,70.0,60
+system_ram_mb,7444.0,7457.55,7501.0,60
+gpu_temperature_c,45.281,45.615,46.0,60
+cpu_temperature_c,50.156,50.481,50.875,60

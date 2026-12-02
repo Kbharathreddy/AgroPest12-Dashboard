@@ -1,0 +1,23 @@
+{
+  "model": "RT-DETR-R18",
+  "checkpoint": "PekingU/rtdetr_r18vd",
+  "framework": "transformers 5.20.2",
+  "torch": "2.11.0+cu130",
+  "python": "3.13.16",
+  "gpu": "Tesla T4",
+  "imgsz": 640,
+  "epochs": 20,
+  "batch": 16,
+  "seed": 42,
+  "amp": true,
+  "optimizer": "AdamW",
+  "lr_head": 0.0001,
+  "lr_backbone": 1e-05,
+  "weight_decay": 0.0001,
+  "grad_clip": 0.1,
+  "warmup_iters": 500,
+  "lr_schedule": "linear warmup, cosine decay to 5% of base lr",
+  "checkpoint_selection": "best validation fitness = 0.1*mAP50 + 0.9*mAP50:95 (COCO evaluator)",
+  "augmentation": "horizontal flip + brightness/contrast + saturation jitter; resize to 640x640; no mosaic",
+  "deviations": "Not Ultralytics: different optimiser, augmentation and loss than the YOLO models (documented)."
+}

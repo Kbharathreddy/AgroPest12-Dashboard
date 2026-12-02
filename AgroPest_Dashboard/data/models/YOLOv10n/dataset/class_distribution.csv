@@ -1,0 +1,13 @@
+Class ID,Class name,Train boxes,Val boxes,Test boxes,Total
+0,Ants,2231,178,87,2496
+1,Bees,1596,110,44,1750
+2,Beetles,1058,100,44,1202
+3,Caterpillars,1740,139,93,1972
+4,Earthworms,1083,72,40,1195
+5,Earwigs,1182,104,73,1359
+6,Grasshoppers,1071,102,55,1228
+7,Moths,1062,101,47,1210
+8,Slugs,918,91,51,1060
+9,Snails,1199,107,50,1356
+10,Wasps,1167,132,47,1346
+11,Weevils,975,105,58,1138

@@ -1,0 +1,38 @@
+===== OFFLINE EDGE DEMONSTRATION =====
+Monday 30 November 2026 10:15:03 AM IST
+===== NETWORK STATUS =====
+DEVICE         TYPE      STATE         CONNECTION 
+eth0           ethernet  disconnected  --         
+wlan0          wifi      unavailable   --         
+p2p-dev-wlan0  wifi-p2p  unavailable   --         
+l4tbr0         bridge    unmanaged     --         
+dummy0         dummy     unmanaged     --         
+rndis0         ethernet  unmanaged     --         
+usb0           ethernet  unmanaged     --         
+lo             loopback  unmanaged     --         
+===== NETWORK ROUTES =====
+===== INTERNET CONNECTIVITY TEST =====
+ping: connect: Network is unreachable
+Internet endpoint not reachable
+===== LOCAL GPU INFERENCE =====
+
+===== ENVIRONMENT =====
+PyTorch: 2.1.0a0+41361538.nv23.06
+CUDA: True
+GPU: Orin
+
+===== TRAINED MODEL =====
+Classes: {0: 'Ants', 1: 'Bees', 2: 'Beetles', 3: 'Caterpillars', 4: 'Earthworms', 5: 'Earwigs', 6: 'Grasshoppers', 7: 'Moths', 8: 'Slugs', 9: 'Snails', 10: 'Wasps', 11: 'Weevils'}
+Available images: 40
+
+0: 640x640 1 Ants, 66.0ms
+1: 640x640 2 Antss, 66.0ms
+2: 640x640 1 Weevils, 66.0ms
+3: 640x640 1 Ants, 66.0ms
+4: 640x640 1 Ants, 66.0ms
+Speed: 2.7ms preprocess, 66.0ms inference, 5.7ms postprocess per image at shape (1, 3, 640, 640)
+Results saved to [1moutputs/jetson_gpu_demo[0m
+
+===== DEPLOYMENT SUCCESSFUL =====
+Images processed: 5
+Results: outputs/jetson_gpu_demo

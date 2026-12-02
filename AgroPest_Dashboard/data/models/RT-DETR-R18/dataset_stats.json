@@ -1,0 +1,17 @@
+{
+  "train": {
+    "images": 11502,
+    "boxes": 15282,
+    "empty_labels": 3
+  },
+  "valid": {
+    "images": 1095,
+    "boxes": 1341,
+    "empty_labels": 0
+  },
+  "test": {
+    "images": 546,
+    "boxes": 689,
+    "empty_labels": 0
+  }
+}

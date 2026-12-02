@@ -1,0 +1,51 @@
+{
+  "model": "YOLO11n",
+  "pretrained": "yolo11n.pt (COCO)",
+  "dataset": "AgroPest-12",
+  "classes": {
+    "0": "Ants",
+    "1": "Bees",
+    "2": "Beetles",
+    "3": "Caterpillars",
+    "4": "Earthworms",
+    "5": "Earwigs",
+    "6": "Grasshoppers",
+    "7": "Moths",
+    "8": "Slugs",
+    "9": "Snails",
+    "10": "Wasps",
+    "11": "Weevils"
+  },
+  "input_size": [
+    640,
+    640
+  ],
+  "epochs": 20,
+  "batch": 16,
+  "seed": 42,
+  "ultralytics": "8.3.40",
+  "onnx_opset": 12,
+  "onnx_input": {
+    "name": "images",
+    "shape": [
+      1,
+      3,
+      640,
+      640
+    ],
+    "dtype": "tensor(float)"
+  },
+  "onnx_output": {
+    "name": "output0",
+    "shape": [
+      1,
+      16,
+      8400
+    ],
+    "dtype": "tensor(float)"
+  },
+  "test_map50": 0.7799140123905159,
+  "test_map50_95": 0.47002916566223707,
+  "params_millions": 2.59218,
+  "model_size_MB": 5.47273
+}

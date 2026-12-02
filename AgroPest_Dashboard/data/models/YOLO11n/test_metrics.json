@@ -1,0 +1,26 @@
+{
+  "model": "YOLO11n",
+  "split": "test",
+  "checkpoint": "best.pt (selected on validation set)",
+  "precision": 0.8590179519632121,
+  "recall": 0.7097966210833381,
+  "f1": 0.7773105250665276,
+  "f1_mean_of_per_class_f1": 0.7702794120900714,
+  "map50": 0.7799140123905159,
+  "map50_95": 0.47002916566223707,
+  "params_millions": 2.59218,
+  "gflops_640": 6.4501248,
+  "model_size_MB": 5.47273,
+  "training_minutes": 43.669999999999995,
+  "best_epoch": 20,
+  "operating_confidence": 0.5075075075075075,
+  "definitions": {
+    "precision_recall": "Mean over the 12 classes, at the confidence that maximises the smoothed mean F1 curve (Ultralytics), matching at IoU 0.50.",
+    "f1": "2*P*R/(P+R) using the macro precision and recall above; f1_mean_of_per_class_f1 is the average of the 12 per-class F1 values.",
+    "map50": "Mean over classes of AP at IoU 0.50.",
+    "map50_95": "Mean over classes of AP averaged over IoU 0.50 to 0.95 in steps of 0.05.",
+    "settings": "val: conf=0.001, NMS IoU=0.7, imgsz=640, batch=16, test split, evaluated once.",
+    "params_gflops": "Unfused model; GFLOPs are the Ultralytics estimate at 640x640.",
+    "model_size": "File size of best.pt (FP16 weights, optimizer state removed)."
+  }
+}

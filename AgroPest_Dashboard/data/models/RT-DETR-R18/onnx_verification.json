@@ -1,0 +1,51 @@
+{
+  "onnx_file": "best.onnx",
+  "opset": 16,
+  "requested_opset": 16,
+  "exporter": "classic",
+  "static": true,
+  "batch": 1,
+  "imgsz": 640,
+  "precision": "FP32",
+  "model_size_MB": 80.79598,
+  "contains_GridSample": true,
+  "input": {
+    "name": "images",
+    "shape": [
+      1,
+      3,
+      640,
+      640
+    ],
+    "dtype": "tensor(float)"
+  },
+  "outputs": [
+    {
+      "name": "logits",
+      "shape": [
+        1,
+        300,
+        12
+      ],
+      "dtype": "tensor(float)"
+    },
+    {
+      "name": "boxes",
+      "shape": [
+        1,
+        300,
+        4
+      ],
+      "dtype": "tensor(float)"
+    }
+  ],
+  "parity": {
+    "images": 20,
+    "max_abs_logit_diff": 1.6407737731933594,
+    "max_abs_box_diff": 0.5905591249465942,
+    "same_count_at_0_25": 20
+  },
+  "preprocessing": "Direct resize (no letterbox) to 640x640, BGR to RGB, divide by 255, NCHW float32.",
+  "output_format": "logits (1, 300, 12): raw class scores, apply sigmoid; boxes (1, 300, 4): normalised cx, cy, w, h relative to the 640x640 input. No separate objectness score.",
+  "postprocessing": "sigmoid(logits); take the top-100 scores over the 300 queries x 12 classes; convert boxes to xyxy; multiply x by the original width and y by the original height. NMS is not used."
+}

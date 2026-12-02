@@ -1,0 +1,63 @@
+{
+  "model": "RT-DETR-R18",
+  "pretrained": "PekingU/rtdetr_r18vd (COCO)",
+  "dataset": "AgroPest-12",
+  "classes": {
+    "0": "Ants",
+    "1": "Bees",
+    "2": "Beetles",
+    "3": "Caterpillars",
+    "4": "Earthworms",
+    "5": "Earwigs",
+    "6": "Grasshoppers",
+    "7": "Moths",
+    "8": "Slugs",
+    "9": "Snails",
+    "10": "Wasps",
+    "11": "Weevils"
+  },
+  "input_size": [
+    640,
+    640
+  ],
+  "epochs": 20,
+  "seed": 42,
+  "transformers": "5.20.2",
+  "onnx_opset": 16,
+  "onnx_contains_GridSample": true,
+  "onnx_input": {
+    "name": "images",
+    "shape": [
+      1,
+      3,
+      640,
+      640
+    ],
+    "dtype": "tensor(float)"
+  },
+  "onnx_outputs": [
+    {
+      "name": "logits",
+      "shape": [
+        1,
+        300,
+        12
+      ],
+      "dtype": "tensor(float)"
+    },
+    {
+      "name": "boxes",
+      "shape": [
+        1,
+        300,
+        4
+      ],
+      "dtype": "tensor(float)"
+    }
+  ],
+  "test_map50": 0.8104627354923585,
+  "test_map50_95": 0.5029093988788395,
+  "params_millions": 20.087296,
+  "model_size_MB_fp16_equiv": 40.174592,
+  "onnx_size_MB": 80.79598
+}

@@ -1,0 +1,16 @@
+{
+  "jetson_sha256_verified": true,
+  "benchmark_images_verified": 40,
+  "sources": [
+    "YOLOv10n_Final_Package(1).zip",
+    "YOLO11n_Deployment_Package (2).zip",
+    "RTDETR_R18_Deployment_Package.zip",
+    "ec-yolo11 (2).ipynb",
+    "AgroPest12_Jetson_Final_Evidence.tar.gz"
+  ],
+  "metric_source": {
+    "YOLOv10n": "ZIP standardized evaluation/test_metrics.json",
+    "YOLO11n": "Executed notebook display, AP rounded to four decimal places in percent; micro metrics from exact counts",
+    "RT-DETR-R18": "ZIP standardized_evaluation/test_metrics.json"
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "dataset": "AgroPest-12",
+  "dataset_slug": "rupankarmajumdar/crop-pests-dataset",
+  "split_image_counts": {
+    "train": 11500,
+    "val": 1095,
+    "test": 546
+  },
+  "total_images": 13141,
+  "total_boxes": 17310,
+  "split_boxes": {
+    "train": 15280,
+    "val": 1341,
+    "test": 689
+  },
+  "num_classes": 12,
+  "class_names": {
+    "0": "Ants",
+    "1": "Bees",
+    "2": "Beetles",
+    "3": "Caterpillars",
+    "4": "Earthworms",
+    "5": "Earwigs",
+    "6": "Grasshoppers",
+    "7": "Moths",
+    "8": "Slugs",
+    "9": "Snails",
+    "10": "Wasps",
+    "11": "Weevils"
+  },
+  "class_bboxes_by_split": {
+    "train": [
+      2231,
+      1595,
+      1058,
+      1740,
+      1083,
+      1182,
+      1071,
+      1062,
+      917,
+      1199,
+      1167,
+      975
+    ],
+    "val": [
+      178,
+      110,
+      100,
+      139,
+      72,
+      104,
+      102,
+      101,
+      91,
+      107,
+      132,
+      105
+    ],
+    "test": [
+      87,
+      44,
+      44,
+      93,
+      40,
+      73,
+      55,
+      47,
+      51,
+      50,
+      47,
+      58
+    ]
+  },
+  "class_images_by_split": {
+    "train": [
+      1032,
+      1100,
+      857,
+      912,
+      720,
+      942,
+      1044,
+      1059,
+      796,
+      1085,
+      1014,
+      960
+    ],
+    "val": [
+      96,
+      99,
+      89,
+      77,
+      53,
+      91,
+      98,
+      100,
+      77,
+      99,
+      116,
+      104
+    ],
+    "test": [
+      54,
+      40,
+      41,
+      46,
+      27,
+      59,
+      38,
+      47,
+      46,
+      44,
+      46,
+      58
+    ]
+  },
+  "median_width": 640.0,
+  "median_height": 640.0,
+  "label_file_status_counts": {
+    "labeled": 13138,
+    "empty_valid": 3
+  },
+  "critical_issues": 0,
+  "orphan_labels": 0,
+  "exact_duplicate_groups": 3,
+  "cross_split_exact_leakage_groups": 0,
+  "same_dhash_cross_split_candidates": 0,
+  "note": "Two confirmed train-test duplicates excluded from training only. Validation and test unchanged. Original dataset untouched. Undetected near-duplicates may remain.",
+  "dataset_version": "AgroPest12_corrected_v2",
+  "original_total_images": 13143,
+  "original_total_boxes": 17312,
+  "confirmed_leakage_pairs_resolved": 2,
+  "excluded_training_images": 2,
+  "excluded_training_boxes": 2
+}

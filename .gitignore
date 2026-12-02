@@ -1,0 +1,62 @@
+# Virtual environments and local dependency installs
+.venv/
+.venv-*/
+venv/
+env/
+ENV/
+.deps/
+__pypackages__/
+
+# Python and notebook caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Archives and temporary files
+*.[zZ][iI][pP]
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+tmp/
+temp/
+*.log
+!/AgroPest_Dashboard/data/jetson/evidence/offline_demonstration.log
+Thumbs.db
+.DS_Store
+
+# Local credentials and secrets
+.env
+.env.*
+!.env.example
+.aws/
+.ssh/
+.netrc
+_netrc
+.git-credentials
+.streamlit/secrets.toml
+secrets.toml
+secrets.json
+secrets.yaml
+secrets.yml
+credentials.json
+credentials.yaml
+credentials.yml
+service-account*.json
+service_account*.json
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local deployment verification
+/.deployment-check/

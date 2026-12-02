@@ -1,0 +1,16 @@
+{
+    "device": "GPU",
+    "backend": "NVIDIA PyTorch CUDA",
+    "unique_images": 40,
+    "measured_inferences": 120,
+    "average_latency_ms": 30.75215324169373,
+    "minimum_latency_ms": 27.715017999980773,
+    "maximum_latency_ms": 40.95681800026796,
+    "p50_latency_ms": 30.646412999885797,
+    "p95_latency_ms": 31.97012155014818,
+    "p99_latency_ms": 35.712931119996945,
+    "std_latency_ms": 1.4338834849996036,
+    "fps": 32.51804815554188,
+    "average_inference_ms": 23.21284810702006,
+    "peak_process_ram_mb": 3361.18359375
+}

@@ -1,0 +1,13 @@
+Metric,Jetson CPU,Jetson GPU
+Average latency (ms),86.076,30.752
+Minimum latency (ms),73.961,27.715
+Maximum latency (ms),236.819,40.957
+P50 latency (ms),79.362,30.646
+P95 latency (ms),109.529,31.97
+P99 latency (ms),223.558,35.713
+Latency standard deviation (ms),24.344,1.434
+FPS,11.618,32.518
+Average model inference (ms),75.863,23.213
+Peak process RAM (MiB),542.891,3361.184
+Speedup factor,1.0,2.799
+Latency reduction (%),0.0,64.273

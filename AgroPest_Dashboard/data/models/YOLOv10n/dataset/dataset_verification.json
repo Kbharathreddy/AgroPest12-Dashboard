@@ -1,0 +1,89 @@
+{
+  "dataset": "rupankarmajumdar/crop-pests-dataset",
+  "dataset_path": "/kaggle/input/datasets/rupankarmajumdar/crop-pests-dataset",
+  "total_images": 13143,
+  "total_boxes": 17312,
+  "class_mapping": {
+    "0": "Ants",
+    "1": "Bees",
+    "2": "Beetles",
+    "3": "Caterpillars",
+    "4": "Earthworms",
+    "5": "Earwigs",
+    "6": "Grasshoppers",
+    "7": "Moths",
+    "8": "Slugs",
+    "9": "Snails",
+    "10": "Wasps",
+    "11": "Weevils"
+  },
+  "splits": {
+    "train": {
+      "images": 11502,
+      "valid_boxes": 15282,
+      "class_counts": {
+        "10": 1167,
+        "11": 975,
+        "1": 1596,
+        "0": 2231,
+        "2": 1058,
+        "3": 1740,
+        "7": 1062,
+        "4": 1083,
+        "5": 1182,
+        "6": 1071,
+        "8": 918,
+        "9": 1199
+      },
+      "missing_labels": [],
+      "empty_labels": [
+        "/kaggle/input/datasets/rupankarmajumdar/crop-pests-dataset/train/images/slug-282-_jpg.rf.5f6074ccbe7eafd8f3ee405c312e0951.jpg",
+        "/kaggle/input/datasets/rupankarmajumdar/crop-pests-dataset/train/images/slug-282-_jpg.rf.9d88ec66f2fbf9f7b9b3919165d49632.jpg",
+        "/kaggle/input/datasets/rupankarmajumdar/crop-pests-dataset/train/images/slug-282-_jpg.rf.e7bb0a44539ffb50022c142019fe0737.jpg"
+      ],
+      "invalid_annotations": []
+    },
+    "val": {
+      "images": 1095,
+      "valid_boxes": 1341,
+      "class_counts": {
+        "11": 105,
+        "0": 178,
+        "1": 110,
+        "2": 100,
+        "3": 139,
+        "9": 107,
+        "7": 101,
+        "4": 72,
+        "8": 91,
+        "5": 104,
+        "6": 102,
+        "10": 132
+      },
+      "missing_labels": [],
+      "empty_labels": [],
+      "invalid_annotations": []
+    },
+    "test": {
+      "images": 546,
+      "valid_boxes": 689,
+      "class_counts": {
+        "11": 58,
+        "0": 87,
+        "2": 44,
+        "1": 44,
+        "3": 93,
+        "7": 47,
+        "4": 40,
+        "5": 73,
+        "6": 55,
+        "8": 51,
+        "9": 50,
+        "10": 47
+      },
+      "missing_labels": [],
+      "empty_labels": [],
+      "invalid_annotations": []
+    }
+  }
+}

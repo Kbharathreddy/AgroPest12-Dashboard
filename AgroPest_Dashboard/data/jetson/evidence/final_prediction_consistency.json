@@ -1,0 +1,9 @@
+{
+    "cpu_boxes": 46,
+    "gpu_boxes": 46,
+    "matched_boxes": 46,
+    "unmatched_cpu_boxes": 0,
+    "unmatched_gpu_boxes": 0,
+    "mean_matched_box_iou": 0.997624073824203,
+    "mean_confidence_difference": 0.00030948675197103143
+}

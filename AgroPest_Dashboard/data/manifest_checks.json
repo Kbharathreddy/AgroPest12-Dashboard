@@ -1,0 +1,22 @@
+{
+  "YOLOv10n": {
+    "image_hashes_match_frozen_manifest": true,
+    "annotations_match_frozen_rounded_0.001px": true,
+    "images": 546,
+    "annotations": 689
+  },
+  "YOLO11n": {
+    "image_hashes_match_frozen_manifest": null,
+    "annotations_match_frozen_rounded_0.001px": null,
+    "note": "Full-test raw predictions and manifest not in supplied ZIP; metrics extracted from executed notebook.",
+    "images": 546,
+    "annotations": 689,
+    "count_source": "ec-yolo11 (2).ipynb: executed standardized evaluation output and assertions. Full-test hashes and annotation coordinates not independently assessed."
+  },
+  "RT-DETR-R18": {
+    "image_hashes_match_frozen_manifest": true,
+    "annotations_match_frozen_rounded_0.001px": true,
+    "images": 546,
+    "annotations": 689
+  }
+}

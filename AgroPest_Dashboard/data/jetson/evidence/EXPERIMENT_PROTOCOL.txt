@@ -1,0 +1,107 @@
+PROJECT
+Edge-Based Smart Agriculture Monitoring System
+
+EXPERIMENT DATE
+30 November 2026
+
+HARDWARE
+NVIDIA Jetson AGX Orin Developer Kit
+ARMv8 12-core processor
+61 GiB usable system memory
+NVIDIA power mode: MODE_50W
+
+SELECTED MODEL
+YOLO11n trained on AgroPest-12
+12 agricultural organism categories
+
+FINAL DEPLOYMENT CONFIGURATIONS
+CPU: ONNX Runtime 1.16.3, CPUExecutionProvider
+GPU: NVIDIA PyTorch 2.1, CUDA 11.4, cuDNN 8.6
+
+CPU model: models/yolo11n/weights/best.onnx
+GPU model: models/yolo11n/weights/best.pt
+
+Both originate from the same trained YOLO11n checkpoint.
+
+EXPERIMENTAL SETTINGS
+Unique benchmark images: 40
+Input resolution: 640 x 640
+Batch size: 1
+Numerical precision: FP32
+Warm-up iterations: 10 per configuration
+Repetitions: 3
+Measured predictions: 120 per configuration
+Confidence threshold: 0.25
+NMS IoU threshold: 0.70
+Final NumPy version: 1.23.5
+
+TIMING METHODOLOGY
+Latency includes prediction pipeline overhead,
+preprocessing, inference and postprocessing.
+Disk image loading and image saving are excluded.
+CUDA synchronization is used for GPU timing.
+Warm-up iterations are excluded.
+
+POSTPROCESSING
+OpenCV CPU-based NMS replaces incompatible
+Torchvision compiled NMS operators.
+Same NMS implementation used in both configurations.
+
+MEMORY MEASUREMENT
+Peak process resident memory is measured using ru_maxrss.
+This is not total GPU or unified-memory consumption.
+
+FINAL VALIDATED RESULTS
+CPU average latency: 86.075626 ms
+GPU average latency: 30.752153 ms
+CPU FPS: 11.617691
+GPU FPS: 32.518048
+Speedup: approximately 2.799x
+Latency reduction: approximately 64.273 percent
+
+PREDICTION CONSISTENCY
+Detection-count agreement: 100 percent
+CPU unique-image detections: 46
+GPU unique-image detections: 46
+Matched bounding boxes: 46
+Matching criterion: same image, same class, IoU >= 0.5
+Mean matched-box IoU: 0.997624073824203
+Mean absolute confidence difference: 0.000309486751971
+
+PRELIMINARY BENCHMARK INVALIDATION
+The original PyTorch CPU configuration generated
+zero detections across all 120 predictions.
+Its 62.189x speedup result is NOT a valid
+equivalent-output performance comparison.
+
+Original results are retained in:
+evidence/original_benchmark/
+
+Use only the corrected final benchmark results.
+
+HARDWARE TELEMETRY
+Collected in a separate sustained GPU experiment.
+Sampling interval: 500 ms
+Workload duration: approximately 30 seconds
+Measured sustained predictions: 971
+Sustained throughput: approximately 32.34 FPS
+Telemetry collected before NumPy version change.
+
+OFFLINE VALIDATION
+Ethernet disconnected.
+Wi-Fi unavailable.
+Internet endpoint unreachable.
+Local GPU inference successfully processed five images.
+
+LIMITATIONS
+The CPU and GPU inference backends differ.
+Results compare deployment configurations rather
+than isolating hardware acceleration alone.
+
+Prediction agreement is not ground-truth accuracy.
+
+Actual power and energy consumption were unavailable.
+The 50W power mode is not measured power consumption.
+
+TensorRT optimization was not performed.
+Cloud inference latency was not experimentally measured.
